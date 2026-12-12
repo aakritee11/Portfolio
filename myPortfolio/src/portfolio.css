@@ -48,6 +48,12 @@ body {
 }
 .nav-links a:hover { color: var(--text); }
 
+@media(max-width:768px){
+  .nav-links{
+    display: none;
+  }
+}
+
 /* HERO */
 .hero {
   min-height: 100vh;

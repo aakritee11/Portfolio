@@ -1,11 +1,25 @@
 const projects = [
-  { title: "Simple Portfolio", desc: "Simple portfolio to know more about me", tags: ["React", "CSS"] },
-//   { title: "Inkflow", desc: "Collaborative rich-text editor with block-based formatting, comments, and multi-user cursors.", tags: ["Next.js", "Yjs", "Tiptap", "Supabase"], live: "#", github: "#" },
-//   { title: "Shopify Companion", desc: "Chrome extension that injects price history graphs and coupons into any Shopify product page.", tags: ["React", "Chrome API", "Node.js"], live: "#", github: "#" },
-//   { title: "Palette AI", desc: "Generate branded color systems from a URL or image using machine learning color extraction.", tags: ["React", "Python", "FastAPI", "OpenCV"], live: "#", github: "#" },
-//   { title: "Runlog", desc: "Minimalist running tracker with Strava sync, pace charts, and weekly streak heatmaps.", tags: ["React Native", "Expo", "Strava API"], live: "#", github: "#" },
-//   { title: "DevDock", desc: "Customizable new-tab dashboard with GitHub activity, weather, todos, and Pomodoro timer.", tags: ["React", "Vite", "GitHub API"], live: "#", github: "#" },
-// 
+  {
+    title: "Video Calling Platform",
+    desc: "A web app for video calls and real-time chat, supporting one-to-one, one-to-many, and many-to-many conversations.",
+    tags: ["Web App", "Video Calling", "Real-Time Chat"],
+    live: "https://videocallsfrontend.onrender.com/",
+    github: "https://github.com/aakritee11/Video-calling-platform",
+  },
+  {
+    title: "Rent Nepal",
+    desc: "A rental platform that helps renters connect directly with property owners, bridging the gap and reducing reliance on brokers.",
+    tags: ["Rental Platform", "Nepal"],
+    live: "https://rentalapp-frontend.onrender.com/",
+    github: "https://github.com/aakritee11/rentalApp",
+  },
+  {
+    title: "Simple Portfolio",
+    desc: "A simple portfolio to learn more about me.",
+    tags: ["React", "CSS"],
+    live: "https://portfolio-a-ten-nu.vercel.app/",
+    github: "https://github.com/aakritee11/Portfolio",
+  },
 ];
 
-export { projects};
+export { projects };

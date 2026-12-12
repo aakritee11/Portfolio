@@ -10,7 +10,7 @@ export default function About(){
           <FadeIn>
             <div className="about-text">
               <p>I am an aspiring software engineer from Nepal, currently pursuing a bachelor’s degree in IT. I’m focused on building full-stack web applications using the<strong>MERN stack </strong> while strengthening my problem-solving skills.</p>
-              <p>Alongside web development, I’m gradually preparing to transition into <strong>AI and machine learning</strong>, with the goal of building intelligent systems that make everyday experiences smarter and more efficient.</p>
+              <p>Alongside web development, I’m gradually learning <strong>AI </strong>, with the goal of building intelligent systems that make everyday experiences smarter and more efficient.</p>
               <p>I’m driven by the idea of using technology to solve real-world problems and aim to grow into a developer who creates impactful, user-focused products.</p>
             </div>
           </FadeIn>

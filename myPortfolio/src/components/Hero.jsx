@@ -10,7 +10,7 @@ export default function Hero(){
           <h1 className="hero-name">Aakriti<br /><span>Tamang</span></h1>
           <div className="hero-bottom">
             <p className="hero-role">
-              Frontend Developer. Focused on building, learning, and solving.
+              Web Developer - learning AI. Focused on building, learning, and solving.
             </p>
             <div className="hero-cta">
               <a href="#projects" className="btn btn-primary">View Work →</a>

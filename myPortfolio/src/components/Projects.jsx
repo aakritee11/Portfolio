@@ -18,10 +18,12 @@ export default function Projects(){
                 <div className="project-tags">
                   {p.tags.map(t => <span key={t} className="project-tag">{t}</span>)}
                 </div>
-                <div className="project-links">
-                  <a href={p.live} className="project-link">↗ Live</a>
-                  <a href={p.github} className="project-link">⌥ GitHub</a>
-                </div>
+                {(p.live || p.github) && (
+                  <div className="project-links">
+                    {p.live && <a href={p.live} className="project-link" target="_blank" rel="noreferrer">↗ Live</a>}
+                    {p.github && <a href={p.github} className="project-link" target="_blank" rel="noreferrer">⌥ GitHub</a>}
+                  </div>
+                )}
               </div>
             ))}
           </div>
