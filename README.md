@@ -4,7 +4,7 @@
 
 ## 🚀 Live Demo
 
-[Visit My Portfolio](https://portfolio-a-ten-nu.vercel.app/)
+[Visit My Portfolio](https://akriti-portfolio-six.vercel.app/)
 
 ## 👋 About
 
