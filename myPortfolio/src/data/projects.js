@@ -17,7 +17,7 @@ const projects = [
     title: "Simple Portfolio",
     desc: "A simple portfolio to learn more about me.",
     tags: ["React", "CSS"],
-    live: "https://portfolio-a-ten-nu.vercel.app/",
+    live: "https://akriti-portfolio-six.vercel.app/",
     github: "https://github.com/aakritee11/Portfolio",
   },
 ];
